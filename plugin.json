@@ -1,0 +1,7 @@
+{
+  "name": "Jarvis",
+  "description": "Skills e agents para o workflow de desenvolvimento.",
+  "version": "0.1.0",
+  "agents": "agents/",
+  "skills": "skills/"
+}

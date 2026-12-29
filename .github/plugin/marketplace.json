@@ -1,0 +1,17 @@
+{
+  "name": "apex-prime",
+  "owner": {
+    "name": "Minsait"
+  },
+  "metadata": {
+    "description": "Marketplace interno do Apex Prime."
+  },
+  "plugins": [
+    {
+      "name": "Jarvis",
+      "source": "./",
+      "description": "Skills e agents para o workflow de desenvolvimento.",
+      "keywords": ["Apex", "Jarvis", "ITS", "spec", "plan", "SDD"]
+    }
+  ]
+}
